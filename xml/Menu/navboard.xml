@@ -1,0 +1,42 @@
+<?xml version="1.0"?>
+<menu>
+  <item>
+    <path>civicrm/navboard</path>
+    <page_callback>CRM_Navboard_Page_Board</page_callback>
+    <title>Navigation Board</title>
+    <access_arguments>access CiviCRM</access_arguments>
+  </item>
+  <item>
+    <path>civicrm/admin/navboard</path>
+    <page_callback>CRM_Navboard_Page_Admin</page_callback>
+    <title>Navigation Boards</title>
+    <desc>Pages of tiles, grouped into headed sections, that link to other CiviCRM screens.</desc>
+    <access_arguments>administer CiviCRM</access_arguments>
+    <adminGroup>Customize Data and Screens</adminGroup>
+    <icon>admin/small/navigation.png</icon>
+  </item>
+  <item>
+    <path>civicrm/admin/navboard/edit</path>
+    <page_callback>CRM_Navboard_Form_Board</page_callback>
+    <title>Navigation Board Settings</title>
+    <access_arguments>administer CiviCRM</access_arguments>
+  </item>
+  <item>
+    <path>civicrm/admin/navboard/layout</path>
+    <page_callback>CRM_Navboard_Page_Layout</page_callback>
+    <title>Edit Navigation Board</title>
+    <access_arguments>administer CiviCRM</access_arguments>
+  </item>
+  <item>
+    <path>civicrm/admin/navboard/section</path>
+    <page_callback>CRM_Navboard_Form_Section</page_callback>
+    <title>Navigation Board Section</title>
+    <access_arguments>administer CiviCRM</access_arguments>
+  </item>
+  <item>
+    <path>civicrm/admin/navboard/tile</path>
+    <page_callback>CRM_Navboard_Form_Tile</page_callback>
+    <title>Navigation Board Tile</title>
+    <access_arguments>administer CiviCRM</access_arguments>
+  </item>
+</menu>

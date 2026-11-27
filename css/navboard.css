@@ -1,0 +1,218 @@
+/* Navigation boards. Uses Riverlea variables where available. */
+.navboard {
+  --navboard-gap: 1rem;
+  --navboard-radius: var(--crm-roundness, 6px);
+  --navboard-bg: var(--crm-c-background, #fff);
+  --navboard-border: var(--crm-c-divider, #d8d8d8);
+  --navboard-text: var(--crm-c-text, #222);
+  --navboard-muted: var(--crm-c-gray-600, #666);
+  --navboard-accent: var(--crm-c-primary, #2c5f8a);
+}
+
+.navboard-admin-links {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: .5rem;
+  margin-bottom: .5rem;
+}
+
+.navboard-badge {
+  display: inline-block;
+  padding: .1em .6em;
+  border-radius: 1em;
+  background: var(--crm-c-warning, #f0ad4e);
+  color: #fff;
+  font-size: .8em;
+}
+
+.navboard-intro {
+  margin: 0 0 1.25rem;
+  font-size: 1.05em;
+  color: var(--navboard-text);
+}
+
+.navboard-section {
+  margin: 0 0 1.75rem;
+}
+
+.crm-container .navboard-section-title {
+  display: flex;
+  align-items: center;
+  gap: .5em;
+  margin: 0 0 .25rem;
+  padding: 0 0 .35rem;
+  border-bottom: 2px solid var(--navboard-border);
+  background: none;
+  color: var(--navboard-text);
+  font-size: 1.25em;
+}
+
+.navboard-section-description {
+  margin: .25rem 0 .75rem;
+  color: var(--navboard-muted);
+}
+
+.navboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: var(--navboard-gap);
+  margin-top: .75rem;
+}
+
+.crm-container a.navboard-tile,
+.navboard-tile {
+  --navboard-tile-color: var(--navboard-accent);
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: .85rem;
+  min-height: 4.5rem;
+  padding: 1rem;
+  border: 1px solid var(--navboard-border);
+  border-left: 4px solid var(--navboard-tile-color);
+  border-radius: var(--navboard-radius);
+  background: var(--navboard-bg);
+  color: var(--navboard-text);
+  text-decoration: none;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .06);
+  transition: box-shadow .15s ease, transform .15s ease;
+}
+
+.crm-container a.navboard-tile:hover,
+.crm-container a.navboard-tile:focus-visible {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, .12);
+  transform: translateY(-1px);
+  text-decoration: none;
+}
+
+.navboard-tile-icon {
+  flex: 0 0 2.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  background: var(--navboard-tile-color);
+  color: #fff;
+  font-size: 1.15rem;
+}
+
+.navboard-tile-text {
+  display: flex;
+  flex-direction: column;
+  gap: .2rem;
+  min-width: 0;
+}
+
+.navboard-tile-title {
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.navboard-ext {
+  font-size: .7em;
+  opacity: .6;
+  margin-left: .25em;
+}
+
+.navboard-tile-description {
+  color: var(--navboard-muted);
+  font-size: .9em;
+  line-height: 1.35;
+}
+
+/* ---- Layout editor ---- */
+.navboard-editor .navboard-section {
+  padding: .75rem;
+  border: 1px dashed var(--navboard-border);
+  border-radius: var(--navboard-radius);
+  background: var(--crm-c-light, #f7f7f7);
+}
+
+.navboard-editor .navboard-section-title {
+  justify-content: space-between;
+}
+
+.navboard-editor .navboard-section-heading {
+  display: flex;
+  align-items: center;
+  gap: .5em;
+}
+
+.navboard-editor .navboard-handle {
+  cursor: grab;
+  color: var(--navboard-muted);
+}
+
+.navboard-editor .navboard-tools {
+  display: flex;
+  gap: .25rem;
+  font-size: .8rem;
+  font-weight: normal;
+}
+
+.navboard-editor .navboard-tools a {
+  padding: .2em .45em;
+  border-radius: 4px;
+  color: var(--navboard-muted);
+}
+
+.navboard-editor .navboard-tools a:hover {
+  background: rgba(0, 0, 0, .08);
+  color: var(--navboard-text);
+}
+
+.navboard-editor .navboard-grid {
+  min-height: 4.5rem;
+}
+
+.navboard-editor .navboard-tile {
+  cursor: grab;
+  padding-right: 4.5rem;
+}
+
+.navboard-editor .navboard-tile .navboard-tools {
+  position: absolute;
+  top: .35rem;
+  right: .35rem;
+}
+
+.navboard-editor .is-disabled {
+  opacity: .5;
+}
+
+.navboard-editor .navboard-placeholder {
+  border: 2px dashed var(--navboard-accent);
+  border-radius: var(--navboard-radius);
+  background: transparent;
+  min-height: 4.5rem;
+}
+
+.navboard-editor .navboard-section-placeholder {
+  margin-bottom: 1.75rem;
+  height: 6rem;
+}
+
+.navboard-editor .navboard-add-tile {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5em;
+  min-height: 4.5rem;
+  border: 2px dashed var(--navboard-border);
+  border-radius: var(--navboard-radius);
+  color: var(--navboard-muted);
+  text-decoration: none;
+}
+
+.navboard-editor .navboard-add-tile:hover {
+  border-color: var(--navboard-accent);
+  color: var(--navboard-accent);
+}
+
+.navboard-editor .navboard-saving {
+  color: var(--navboard-muted);
+  font-size: .9em;
+}
